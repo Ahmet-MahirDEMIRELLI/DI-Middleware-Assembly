@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "Middleware.WebAPI.Controllers.ValuesController",
+    "Method": "Method",
+    "RelativePath": "api/Values",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

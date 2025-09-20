@@ -1,0 +1,11 @@
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\Assembly&Reflection\AssemblyFundamentals\AssemblyFundamentals.MyEndpoints\bin\Debug\net9.0\AssemblyFundamentals.MyEndpoints.deps.json
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\Assembly&Reflection\AssemblyFundamentals\AssemblyFundamentals.MyEndpoints\bin\Debug\net9.0\AssemblyFundamentals.MyEndpoints.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\Assembly&Reflection\AssemblyFundamentals\AssemblyFundamentals.MyEndpoints\bin\Debug\net9.0\AssemblyFundamentals.MyEndpoints.pdb
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\Assembly&Reflection\AssemblyFundamentals\AssemblyFundamentals.MyEndpoints\obj\Debug\net9.0\AssemblyFundamentals.MyEndpoints.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\Assembly&Reflection\AssemblyFundamentals\AssemblyFundamentals.MyEndpoints\obj\Debug\net9.0\AssemblyFundamentals.MyEndpoints.AssemblyInfoInputs.cache
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\Assembly&Reflection\AssemblyFundamentals\AssemblyFundamentals.MyEndpoints\obj\Debug\net9.0\AssemblyFundamentals.MyEndpoints.AssemblyInfo.cs
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\Assembly&Reflection\AssemblyFundamentals\AssemblyFundamentals.MyEndpoints\obj\Debug\net9.0\AssemblyFundamentals.MyEndpoints.csproj.CoreCompileInputs.cache
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\Assembly&Reflection\AssemblyFundamentals\AssemblyFundamentals.MyEndpoints\obj\Debug\net9.0\AssemblyFundamentals.MyEndpoints.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\Assembly&Reflection\AssemblyFundamentals\AssemblyFundamentals.MyEndpoints\obj\Debug\net9.0\refint\AssemblyFundamentals.MyEndpoints.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\Assembly&Reflection\AssemblyFundamentals\AssemblyFundamentals.MyEndpoints\obj\Debug\net9.0\AssemblyFundamentals.MyEndpoints.pdb
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\Assembly&Reflection\AssemblyFundamentals\AssemblyFundamentals.MyEndpoints\obj\Debug\net9.0\ref\AssemblyFundamentals.MyEndpoints.dll

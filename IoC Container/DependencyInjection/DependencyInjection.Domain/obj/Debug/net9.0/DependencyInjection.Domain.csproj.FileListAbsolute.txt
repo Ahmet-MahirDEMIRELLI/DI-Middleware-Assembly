@@ -1,0 +1,11 @@
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.Domain\bin\Debug\net9.0\DependencyInjection.Domain.deps.json
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.Domain\bin\Debug\net9.0\DependencyInjection.Domain.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.Domain\bin\Debug\net9.0\DependencyInjection.Domain.pdb
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.Domain\obj\Debug\net9.0\DependencyInjection.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.Domain\obj\Debug\net9.0\DependencyInjection.Domain.AssemblyInfoInputs.cache
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.Domain\obj\Debug\net9.0\DependencyInjection.Domain.AssemblyInfo.cs
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.Domain\obj\Debug\net9.0\DependencyInjection.Domain.csproj.CoreCompileInputs.cache
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.Domain\obj\Debug\net9.0\DependencyInjection.Domain.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.Domain\obj\Debug\net9.0\refint\DependencyInjection.Domain.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.Domain\obj\Debug\net9.0\DependencyInjection.Domain.pdb
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.Domain\obj\Debug\net9.0\ref\DependencyInjection.Domain.dll

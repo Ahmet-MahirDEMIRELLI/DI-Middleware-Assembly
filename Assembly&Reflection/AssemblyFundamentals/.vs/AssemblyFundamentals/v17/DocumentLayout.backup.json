@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AhmetMahirDemirelli\\Desktop\\Ders\\Courses\\Udemy\\Assembly\u0026Reflection\\AssemblyFundamentals\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD1B757F-2A0A-4F37-AF7E-57E51556B5B1}|AssemblyFundamentals.WebAPI\\AssemblyFundamentals.WebAPI.csproj|c:\\users\\ahmetmahirdemirelli\\desktop\\ders\\courses\\udemy\\assembly\u0026reflection\\assemblyfundamentals\\assemblyfundamentals.webapi\\modules\\basketmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD1B757F-2A0A-4F37-AF7E-57E51556B5B1}|AssemblyFundamentals.WebAPI\\AssemblyFundamentals.WebAPI.csproj|solutionrelative:assemblyfundamentals.webapi\\modules\\basketmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD1B757F-2A0A-4F37-AF7E-57E51556B5B1}|AssemblyFundamentals.WebAPI\\AssemblyFundamentals.WebAPI.csproj|c:\\users\\ahmetmahirdemirelli\\desktop\\ders\\courses\\udemy\\assembly\u0026reflection\\assemblyfundamentals\\assemblyfundamentals.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD1B757F-2A0A-4F37-AF7E-57E51556B5B1}|AssemblyFundamentals.WebAPI\\AssemblyFundamentals.WebAPI.csproj|solutionrelative:assemblyfundamentals.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEBE82F2-AE62-4219-87E5-F4D36D645890}|AssemblyFundamentals.MyEndpoints\\AssemblyFundamentals.MyEndpoints.csproj|c:\\users\\ahmetmahirdemirelli\\desktop\\ders\\courses\\udemy\\assembly\u0026reflection\\assemblyfundamentals\\assemblyfundamentals.myendpoints\\extenssions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEBE82F2-AE62-4219-87E5-F4D36D645890}|AssemblyFundamentals.MyEndpoints\\AssemblyFundamentals.MyEndpoints.csproj|solutionrelative:assemblyfundamentals.myendpoints\\extenssions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD1B757F-2A0A-4F37-AF7E-57E51556B5B1}|AssemblyFundamentals.WebAPI\\AssemblyFundamentals.WebAPI.csproj|c:\\users\\ahmetmahirdemirelli\\desktop\\ders\\courses\\udemy\\assembly\u0026reflection\\assemblyfundamentals\\assemblyfundamentals.webapi\\modules\\categorymodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD1B757F-2A0A-4F37-AF7E-57E51556B5B1}|AssemblyFundamentals.WebAPI\\AssemblyFundamentals.WebAPI.csproj|solutionrelative:assemblyfundamentals.webapi\\modules\\categorymodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD1B757F-2A0A-4F37-AF7E-57E51556B5B1}|AssemblyFundamentals.WebAPI\\AssemblyFundamentals.WebAPI.csproj|c:\\users\\ahmetmahirdemirelli\\desktop\\ders\\courses\\udemy\\assembly\u0026reflection\\assemblyfundamentals\\assemblyfundamentals.webapi\\modules\\productmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD1B757F-2A0A-4F37-AF7E-57E51556B5B1}|AssemblyFundamentals.WebAPI\\AssemblyFundamentals.WebAPI.csproj|solutionrelative:assemblyfundamentals.webapi\\modules\\productmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BasketModule.cs",
+              "DocumentMoniker": "C:\\Users\\AhmetMahirDemirelli\\Desktop\\Ders\\Courses\\Udemy\\Assembly\u0026Reflection\\AssemblyFundamentals\\AssemblyFundamentals.WebAPI\\Modules\\BasketModule.cs",
+              "RelativeDocumentMoniker": "AssemblyFundamentals.WebAPI\\Modules\\BasketModule.cs",
+              "ToolTip": "C:\\Users\\AhmetMahirDemirelli\\Desktop\\Ders\\Courses\\Udemy\\Assembly\u0026Reflection\\AssemblyFundamentals\\AssemblyFundamentals.WebAPI\\Modules\\BasketModule.cs",
+              "RelativeToolTip": "AssemblyFundamentals.WebAPI\\Modules\\BasketModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T19:34:34.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AhmetMahirDemirelli\\Desktop\\Ders\\Courses\\Udemy\\Assembly\u0026Reflection\\AssemblyFundamentals\\AssemblyFundamentals.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "AssemblyFundamentals.WebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\AhmetMahirDemirelli\\Desktop\\Ders\\Courses\\Udemy\\Assembly\u0026Reflection\\AssemblyFundamentals\\AssemblyFundamentals.WebAPI\\Program.cs",
+              "RelativeToolTip": "AssemblyFundamentals.WebAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T19:26:14.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Extenssions.cs",
+              "DocumentMoniker": "C:\\Users\\AhmetMahirDemirelli\\Desktop\\Ders\\Courses\\Udemy\\Assembly\u0026Reflection\\AssemblyFundamentals\\AssemblyFundamentals.MyEndpoints\\Extenssions.cs",
+              "RelativeDocumentMoniker": "AssemblyFundamentals.MyEndpoints\\Extenssions.cs",
+              "ToolTip": "C:\\Users\\AhmetMahirDemirelli\\Desktop\\Ders\\Courses\\Udemy\\Assembly\u0026Reflection\\AssemblyFundamentals\\AssemblyFundamentals.MyEndpoints\\Extenssions.cs",
+              "RelativeToolTip": "AssemblyFundamentals.MyEndpoints\\Extenssions.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T19:27:06.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryModule.cs",
+              "DocumentMoniker": "C:\\Users\\AhmetMahirDemirelli\\Desktop\\Ders\\Courses\\Udemy\\Assembly\u0026Reflection\\AssemblyFundamentals\\AssemblyFundamentals.WebAPI\\Modules\\CategoryModule.cs",
+              "RelativeDocumentMoniker": "AssemblyFundamentals.WebAPI\\Modules\\CategoryModule.cs",
+              "ToolTip": "C:\\Users\\AhmetMahirDemirelli\\Desktop\\Ders\\Courses\\Udemy\\Assembly\u0026Reflection\\AssemblyFundamentals\\AssemblyFundamentals.WebAPI\\Modules\\CategoryModule.cs",
+              "RelativeToolTip": "AssemblyFundamentals.WebAPI\\Modules\\CategoryModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T19:22:20.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductModule.cs",
+              "DocumentMoniker": "C:\\Users\\AhmetMahirDemirelli\\Desktop\\Ders\\Courses\\Udemy\\Assembly\u0026Reflection\\AssemblyFundamentals\\AssemblyFundamentals.WebAPI\\Modules\\ProductModule.cs",
+              "RelativeDocumentMoniker": "AssemblyFundamentals.WebAPI\\Modules\\ProductModule.cs",
+              "ToolTip": "C:\\Users\\AhmetMahirDemirelli\\Desktop\\Ders\\Courses\\Udemy\\Assembly\u0026Reflection\\AssemblyFundamentals\\AssemblyFundamentals.WebAPI\\Modules\\ProductModule.cs",
+              "RelativeToolTip": "AssemblyFundamentals.WebAPI\\Modules\\ProductModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T19:14:37.221Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

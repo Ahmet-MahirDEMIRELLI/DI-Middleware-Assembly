@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "oqN+qGfRxiQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\AhmetMahirDemirelli\\Desktop\\Ders\\Courses\\Udemy\\Assembly&Reflection\\AssemblyFundamentals\\AssemblyFundamentals.WebAPI\\AssemblyFundamentals.WebAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\AhmetMahirDemirelli\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.9\\microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
+    "C:\\Users\\AhmetMahirDemirelli\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\AhmetMahirDemirelli\\.nuget\\packages\\scalar.aspnetcore\\2.8.5\\scalar.aspnetcore.2.8.5.nupkg.sha512"
+  ],
+  "logs": []
+}

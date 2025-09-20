@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AssemblyFundamentals.WebAPI", "AssemblyFundamentals.WebAPI\AssemblyFundamentals.WebAPI.csproj", "{BD1B757F-2A0A-4F37-AF7E-57E51556B5B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AssemblyFundamentals.MyEndpoints", "AssemblyFundamentals.MyEndpoints\AssemblyFundamentals.MyEndpoints.csproj", "{BEBE82F2-AE62-4219-87E5-F4D36D645890}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD1B757F-2A0A-4F37-AF7E-57E51556B5B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD1B757F-2A0A-4F37-AF7E-57E51556B5B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD1B757F-2A0A-4F37-AF7E-57E51556B5B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD1B757F-2A0A-4F37-AF7E-57E51556B5B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BEBE82F2-AE62-4219-87E5-F4D36D645890}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEBE82F2-AE62-4219-87E5-F4D36D645890}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEBE82F2-AE62-4219-87E5-F4D36D645890}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEBE82F2-AE62-4219-87E5-F4D36D645890}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {41BA09FA-EDCD-4DBE-9D04-C3AD9CB2012D}
+	EndGlobalSection
+EndGlobal

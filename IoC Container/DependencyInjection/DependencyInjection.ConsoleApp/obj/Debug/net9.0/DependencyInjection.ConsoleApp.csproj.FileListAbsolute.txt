@@ -1,0 +1,18 @@
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\Dependency Injection, Middleware, Assembly, Reflection in C#\DependencyInjection\DependencyInjection.ConsoleApp\obj\Debug\net9.0\DependencyInjection.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\Dependency Injection, Middleware, Assembly, Reflection in C#\DependencyInjection\DependencyInjection.ConsoleApp\obj\Debug\net9.0\DependencyInjection.ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\Dependency Injection, Middleware, Assembly, Reflection in C#\DependencyInjection\DependencyInjection.ConsoleApp\obj\Debug\net9.0\DependencyInjection.ConsoleApp.AssemblyInfo.cs
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\Dependency Injection, Middleware, Assembly, Reflection in C#\DependencyInjection\DependencyInjection.ConsoleApp\obj\Debug\net9.0\DependencyInjection.ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.ConsoleApp\bin\Debug\net9.0\DependencyInjection.ConsoleApp.exe
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.ConsoleApp\bin\Debug\net9.0\DependencyInjection.ConsoleApp.deps.json
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.ConsoleApp\bin\Debug\net9.0\DependencyInjection.ConsoleApp.runtimeconfig.json
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.ConsoleApp\bin\Debug\net9.0\DependencyInjection.ConsoleApp.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.ConsoleApp\bin\Debug\net9.0\DependencyInjection.ConsoleApp.pdb
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.ConsoleApp\obj\Debug\net9.0\DependencyInjection.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.ConsoleApp\obj\Debug\net9.0\DependencyInjection.ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.ConsoleApp\obj\Debug\net9.0\DependencyInjection.ConsoleApp.AssemblyInfo.cs
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.ConsoleApp\obj\Debug\net9.0\DependencyInjection.ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.ConsoleApp\obj\Debug\net9.0\DependencyInjection.ConsoleApp.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.ConsoleApp\obj\Debug\net9.0\refint\DependencyInjection.ConsoleApp.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.ConsoleApp\obj\Debug\net9.0\DependencyInjection.ConsoleApp.pdb
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.ConsoleApp\obj\Debug\net9.0\DependencyInjection.ConsoleApp.genruntimeconfig.cache
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\IoC Container\DependencyInjection\DependencyInjection.ConsoleApp\obj\Debug\net9.0\ref\DependencyInjection.ConsoleApp.dll

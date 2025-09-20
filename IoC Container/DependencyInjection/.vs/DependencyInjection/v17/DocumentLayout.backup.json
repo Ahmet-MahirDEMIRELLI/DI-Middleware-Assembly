@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AhmetMahirDemirelli\\Desktop\\Ders\\Courses\\Udemy\\IoC Container\\DependencyInjection\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21EB4B44-C889-49AB-8877-B6706CA361A4}|DependencyInjection.Infrastructure\\DependencyInjection.Infrastructure.csproj|c:\\users\\ahmetmahirdemirelli\\desktop\\ders\\courses\\udemy\\ioc container\\dependencyinjection\\dependencyinjection.infrastructure\\serviceregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21EB4B44-C889-49AB-8877-B6706CA361A4}|DependencyInjection.Infrastructure\\DependencyInjection.Infrastructure.csproj|solutionrelative:dependencyinjection.infrastructure\\serviceregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServiceRegistrar.cs",
+              "DocumentMoniker": "C:\\Users\\AhmetMahirDemirelli\\Desktop\\Ders\\Courses\\Udemy\\IoC Container\\DependencyInjection\\DependencyInjection.Infrastructure\\ServiceRegistrar.cs",
+              "RelativeDocumentMoniker": "DependencyInjection.Infrastructure\\ServiceRegistrar.cs",
+              "ToolTip": "C:\\Users\\AhmetMahirDemirelli\\Desktop\\Ders\\Courses\\Udemy\\IoC Container\\DependencyInjection\\DependencyInjection.Infrastructure\\ServiceRegistrar.cs",
+              "RelativeToolTip": "DependencyInjection.Infrastructure\\ServiceRegistrar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:37:19.592Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
